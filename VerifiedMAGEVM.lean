@@ -1,0 +1,4 @@
+import VerifiedMAGEVM.ObliviousKnownFutureBelady
+import VerifiedMAGEVM.ZeroFaultPrefetchOverlap
+import VerifiedMAGEVM.BeladyVsLRUCyclicLoop
+import VerifiedMAGEVM.MAGEVMSoundnessExtractor
